@@ -1,0 +1,15 @@
+#cedula-loader {
+    display:none;
+    font-size: 12px;
+    color:#666;
+}
+
+#cedula-status.success {
+    color: green;
+    font-size: 12px;
+}
+
+#cedula-status.error {
+    color: red;
+    font-size: 12px;
+}
